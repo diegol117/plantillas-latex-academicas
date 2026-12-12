@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es-419" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO principal (LATAM) -->
+  <title>Plantillas LaTeX Académicas — Apuntes, Beamer y Tesis | Diego Linares</title>
+  <meta name="description" content="Descarga plantillas LaTeX en español para apuntes de matemáticas, cajas tcolorbox, presentaciones Beamer y trabajo especial de grado. Incluye vista previa PDF y ZIP." />
+  <meta name="keywords" content="plantillas latex, plantillas latex español, apuntes matematicos latex, plantilla tesis latex, trabajo especial de grado latex, diapositivas beamer español, tcolorbox, tikz, latam" />
+  <meta name="author" content="Diego Linares" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://diegol117.github.io/plantillas-latex-academicas/" />
+
+  <!-- Open Graph / Redes sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_LA" />
+  <meta property="og:site_name" content="Plantillas LaTeX Académicas" />
+  <meta property="og:title" content="Plantillas LaTeX Académicas — Apuntes, Beamer y Tesis" />
+  <meta property="og:description" content="Modelos LaTeX listos para compilar en español: apuntes tipográficos, entornos rectangulares tcolorbox, presentaciones Beamer y tesis universitarias." />
+  <meta property="og:url" content="https://diegol117.github.io/plantillas-latex-academicas/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Plantillas LaTeX Académicas — Diego Linares" />
+  <meta name="twitter:description" content="Colección de plantillas LaTeX en español para apuntes, Beamer y trabajo final de grado." />
+
+  <!-- Datos estructurados (Schema.org) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareSourceCode",
+      "name": "Plantillas LaTeX Académicas",
+      "description": "Repositorio de plantillas LaTeX en español para apuntes universitarios, presentaciones Beamer y trabajos especiales de grado.",
+      "inLanguage": "es-419",
+      "codeRepository": "https://github.com/diegol117/plantillas-latex-academicas",
+      "url": "https://diegol117.github.io/plantillas-latex-academicas/",
+      "programmingLanguage": "TeX",
+      "author": {
+        "@type": "Person",
+        "name": "Diego Linares",
+        "url": "https://diegol117.github.io/",
+        "sameAs": "https://www.linkedin.com/in/diegolinares117/"
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Barra superior utilitaria -->
+  <nav class="top-bar" aria-label="Navegación superior">
+    <div class="top-bar-inner">
+      <div class="top-left">
+        <a
+          href="https://diegol117.github.io/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-pill"
+          title="Sitio web del autor"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3.1 2.5 11h2.2v9.4h5.6v-6h3.4v6h5.6V11h2.2L12 3.1z"/>
+          </svg>
+          <span>Autor</span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/diegolinares117/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-icon"
+          aria-label="LinkedIn de Diego Linares"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.5 17.5h-2.4v-7.4h2.4v7.4zM7.3 9.1a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zM18 17.5h-2.4v-3.9c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.8v4h-2.4s0-6.7 0-7.4h2.4v1.1c.3-.5.9-1.2 2.2-1.2 1.6 0 2.8 1.1 2.8 3.4v4.1z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="top-actions">
+        <a
+          href="descargas/coleccion-completa-latex.zip"
+          download="Coleccion_Completa_LaTeX.zip"
+          class="btn-ghost download-all-btn"
+          data-title="Colección Completa Académica (545 KB)"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/>
+          </svg>
+          <span>Descargar todo · 545 KB</span>
+        </a>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema claro/oscuro" title="Alternar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <h1>Plantillas <span class="gradient-text">LaTeX</span> Académicas</h1>
+      <p class="subtitle">
+        Modelos listos para compilar en español: previsualiza el PDF, revisa las macros incluidas o descarga el paquete ZIP para tus apuntes, presentaciones o tesis.
+      </p>
+    </header>
+
+    <section class="cards-grid" id="templates-grid" aria-label="Modelos LaTeX disponibles">
+      <!-- Renderizado dinámico desde app.js -->
+    </section>
+
+    <!-- Guía rápida colapsable -->
+    <section class="compile-guide" aria-label="Guía rápida de compilación">
+      <details class="guide-accordion">
+        <summary class="guide-summary">
+          <div class="guide-summary-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/>
+            </svg>
+            <span>Guía rápida de compilación y solución de errores frecuentes</span>
+          </div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </summary>
+        <div class="guide-content">
+          <div class="guide-grid">
+            <div class="guide-item">
+              <h3>1. Compilación estándar (2 pasadas)</h3>
+              <p>Ejecuta dos veces para resolver tablas de contenido, marcadores PDF y referencias de teoremas:</p>
+              <pre><code>pdflatex main.tex && pdflatex main.tex</code></pre>
+            </div>
+            <div class="guide-item">
+              <h3>2. Codificación de acentos (UTF-8 vs Latin1)</h3>
+              <p>Si usas editores modernos y ves símbolos extraños en tildes o eñes, verifica en el preámbulo:</p>
+              <pre><code>\usepackage[utf8]{inputenc}</code></pre>
+            </div>
+            <div class="guide-item">
+              <h3>3. Estructura modular</h3>
+              <p>Mantén intactas las subcarpetas <code>preamble/</code>, <code>codigos/</code> y <code>fig/</code> para que los <code>\input</code> no fallen.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="https://github.com/diegol117/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>·</span>
+        <a href="https://diegol117.github.io/" target="_blank" rel="noopener noreferrer">Autor</a>
+        <span>·</span>
+        <a href="https://www.linkedin.com/in/diegolinares117/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <span>Compilación recomendada: <code>pdfLaTeX</code> (2 pasadas) · Diego Linares</span>
+    </footer>
+  </main>
+
+  <!-- Modal de Vista Previa (PDF + Documentación) -->
+  <div class="modal-backdrop" id="preview-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <header class="modal-header">
+        <div>
+          <span class="modal-tag" id="modal-tag">book · modular</span>
+          <h2 class="modal-title" id="modal-title">Título de la plantilla</h2>
+        </div>
+        <div class="modal-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tab="pdf" role="tab" aria-selected="true">Vista previa PDF</button>
+          <button type="button" class="tab-btn" data-tab="readme" role="tab" aria-selected="false">Macros y uso</button>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar vista previa">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </header>
+
+      <div class="modal-body">
+        <div class="tab-panel active" id="panel-pdf">
+          <div class="pdf-wrapper">
+            <iframe id="pdf-frame" title="Vista previa del PDF compilado" loading="lazy"></iframe>
+            <div class="pdf-fallback">
+              <p>Si el navegador bloquea la vista previa embebida, puedes abrir el PDF directamente:</p>
+              <a id="pdf-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary">Abrir PDF en nueva pestaña</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-readme">
+          <div class="readme-content" id="readme-container"></div>
+        </div>
+      </div>
+
+      <footer class="modal-footer">
+        <a id="modal-download-btn" href="#" download class="download-btn modal-dl">
+          <span>Descargar plantilla (.zip)</span>
+        </a>
+      </footer>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
