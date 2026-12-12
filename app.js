@@ -73,7 +73,7 @@ const templates = [
   },
   {
     id: "trabajo-final-grado",
-    title: "Tesis y Trabajo Especial de Grado — Formato Institucional",
+    title: "Pasantías y Trabajo Especial de Grado — Formato Institucional",
     tag: "tesis · apa",
     description:
       "Modelo universitario completo con portada formal, resumen, entornos de teoremas, algoritmos y bibliografía estilo APA.",
